@@ -1,0 +1,6 @@
+{
+  "name": "InstaClone",
+  "description": "Instagram clone with photo sharing, camera filters, direct messaging, ephemeral stories, explore, and admin moderation panel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
